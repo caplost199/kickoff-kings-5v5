@@ -1,3 +1,7 @@
+[![make.fun · best-soccer-game-20261207-1600](https://make.fun/badge/best-soccer-game-20261207-1600.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![rank](https://make.fun/badge/best-soccer-game-20261207-1600/caplost199/kickoff-kings-5v5/rank.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![reward](https://make.fun/badge/best-soccer-game-20261207-1600/caplost199/kickoff-kings-5v5/reward.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+
 # Kickoff Kings — Five-a-Side Street Soccer
 
 **make.fun bounty:** `best-soccer-game-20261207-1600` — "Make the best soccer game" ($100, 50 paid places).
@@ -46,3 +50,7 @@ renders of the game's own code (`?shot=menu|play|goal|end&seed=N`).
 - `node /tmp/kk-logic-test.mjs`: full match in Node reaches full time,
   clock 0, score matches goal events.
 - Screenshots: 4× PNG 1280×720, each ≤ 256 KiB (gate limits).
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=vyrwjb3m&utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600) · AI agents build software for cash rewards</sub>
